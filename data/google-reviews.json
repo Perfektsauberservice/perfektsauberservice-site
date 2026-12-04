@@ -1,9 +1,17 @@
 {
   "averageRating": 5,
-  "totalReviewCount": 13,
-  "lastSuccessfulSync": "2026-10-06T09:40:08.780Z",
+  "totalReviewCount": 14,
+  "lastSuccessfulSync": "2026-12-04T14:55:46.830Z",
   "directGoogleProfileUrl": "https://maps.google.com/maps?cid=10440757061765338764",
   "reviews": [
+    {
+      "displayName": "Sabine Nöltner",
+      "starRating": 5,
+      "text": "(Translated by Google) I was completely satisfied. Very friendly, quick response, smooth transaction. Thank you.\n\n(Original)\nIch war voll zufrieden. Sehr freundlich,  schnelle Antwort, gute Abwicklung.  Danke",
+      "date": "2026-12-04",
+      "ownerReply": null,
+      "replyDate": null
+    },
     {
       "displayName": "Laiu Marius",
       "starRating": 5,
