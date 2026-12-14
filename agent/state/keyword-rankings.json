@@ -1,783 +1,6 @@
 {
   "weeks": [
     {
-      "date": "2026-09-21",
-      "keywords": [
-        {
-          "query": "Entrümpelung Rastatt",
-          "city": "Rastatt",
-          "service": "Entrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Rümpelprofi24",
-              "rating": 5,
-              "reviews": 45,
-              "address": "Gartenstraße 40, 76437 Rastatt",
-              "website": "https://www.ruempelprofi24.de/rastatt/"
-            },
-            {
-              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
-              "rating": 5,
-              "reviews": 113,
-              "address": "Gartenstraße 1a, 76467 Bietigheim",
-              "website": "https://www.dieruempelcrew.de/"
-            },
-            {
-              "name": "MBA Entrümpelung",
-              "rating": 5,
-              "reviews": 2,
-              "address": "Herrenstraße 39, 76437 Rastatt",
-              "website": "https://www.mbaentrumpelunginrastatt.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Haushaltsauflösung & Entrümpelung in Rastatt mit Festpreis!",
-              "link": "https://www.ruempelprofi24.de/rastatt/",
-              "snippet": "Haushaltsauflösung & Entrümpelung in Rastatt. ✓Wohnungsauflösung✓Sperrmüll ✓Entrümpelungen ✓Ihr Fachbetrieb aus Rastatt. ☎️ 07222/4013600."
-            },
-            {
-              "title": "Startseite - Hoffmann Entrümpelung – Ihr zuverlässiger Partner für ...",
-              "link": "https://hoffmannentruempelung.de/",
-              "snippet": "Als erfahrenes Familienunternehmen bieten wir Ihnen professionelle Entrümpelungs- und Gebäude-reinigungsdienste in Rastatt, Karlsruhe, Bühl und Umgebung. Ob ..."
-            },
-            {
-              "title": "Entrümpelung in Rastatt (22 Treffer) - Gelbe Seiten",
-              "link": "https://www.gelbeseiten.de/branchen/entr%C3%BCmpelung/rastatt",
-              "snippet": "Entrümpelung in Rastatt (22 Treffer) · Setzer Umzüge · RuckZuck Haushaltsauflösung · Braun Gerüstbau · Licht + Hoffnung e.V. · Isaenco Rastatt · Allroundservice ..."
-            }
-          ]
-        },
-        {
-          "query": "Haushaltsauflösung Rastatt",
-          "city": "Rastatt",
-          "service": "Haushaltsauflösung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Rümpelprofi24",
-              "rating": 5,
-              "reviews": 45,
-              "address": "Gartenstraße 40, 76437 Rastatt",
-              "website": "https://www.ruempelprofi24.de/rastatt/"
-            },
-            {
-              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
-              "rating": 5,
-              "reviews": 113,
-              "address": "Gartenstraße 1a, 76467 Bietigheim",
-              "website": "https://www.dieruempelcrew.de/"
-            },
-            {
-              "name": "MBA Entrümpelung",
-              "rating": 5,
-              "reviews": 2,
-              "address": "Herrenstraße 39, 76437 Rastatt",
-              "website": "https://www.mbaentrumpelunginrastatt.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Haushaltsauflösung & Entrümpelung in Rastatt mit Festpreis!",
-              "link": "https://www.ruempelprofi24.de/rastatt/",
-              "snippet": "Haushaltsauflösung & Entrümpelung in Rastatt. ✓Wohnungsauflösung✓Sperrmüll ✓Entrümpelungen ✓Ihr Fachbetrieb aus Rastatt. ☎️ 07222/4013600."
-            },
-            {
-              "title": "Wohnungsauflösung in Rastatt | kleinanzeigen.de",
-              "link": "https://www.kleinanzeigen.de/s-rastatt/wohnungsaufl%C3%B6sung/k0l8193",
-              "snippet": "Sie suchen Hilfe bei einer Wohnungsauflösung oder müssen einen vollgestellten Keller räumen? Wir packen an! Egal ob Privathaushalt, Mes... VB. Entrümpelung, ..."
-            },
-            {
-              "title": "Haushaltsauflösung Rastatt - wir Freischaufler räumen für Sie vor Ort !",
-              "link": "https://freischaufler.de/haushaltsaufloesung/rastatt/",
-              "snippet": "Gemeinsam mit Ihnen oder einem von Ihnen Beauftragten gehen wir durch das Räumungsobjekt wie z.B. Haus, Dachgeschoss, Keller, Garage oder die Wohnung und ..."
-            }
-          ]
-        },
-        {
-          "query": "Wohnungsauflösung Rastatt",
-          "city": "Rastatt",
-          "service": "Wohnungsauflösung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Rümpelprofi24",
-              "rating": 5,
-              "reviews": 45,
-              "address": "Gartenstraße 40, 76437 Rastatt",
-              "website": "https://www.ruempelprofi24.de/rastatt/"
-            },
-            {
-              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
-              "rating": 5,
-              "reviews": 113,
-              "address": "Gartenstraße 1a, 76467 Bietigheim",
-              "website": "https://www.dieruempelcrew.de/"
-            },
-            {
-              "name": "MBA Entrümpelung",
-              "rating": 5,
-              "reviews": 2,
-              "address": "Herrenstraße 39, 76437 Rastatt",
-              "website": "https://www.mbaentrumpelunginrastatt.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Haushaltsauflösung & Entrümpelung in Rastatt mit Festpreis!",
-              "link": "https://www.ruempelprofi24.de/rastatt/",
-              "snippet": "Haushaltsauflösung & Entrümpelung in Rastatt. ✓Wohnungsauflösung✓Sperrmüll ✓Entrümpelungen ✓Ihr Fachbetrieb aus Rastatt. ☎️ 07222/4013600."
-            },
-            {
-              "title": "Wohnungsauflösung in Rastatt | kleinanzeigen.de",
-              "link": "https://www.kleinanzeigen.de/s-rastatt/wohnungsaufl%C3%B6sung/k0l8193",
-              "snippet": "Sie suchen Hilfe bei einer Wohnungsauflösung oder müssen einen vollgestellten Keller räumen? Wir packen an! Egal ob Privathaushalt, Mes... VB. Entrümpelung, ..."
-            },
-            {
-              "title": "Wohnungsauflösung Rastatt – Festpreis - Rohrer Immobilien GmbH",
-              "link": "https://www.rohrer-immo.de/wohnungsaufloesungen/regionen/rastatt",
-              "snippet": "In Rastatt lösen wir Mietwohnungen in der Innenstadt sowie Wohnungen in Niederbühl, Ottersdorf, Plittersdorf und Rauental auf. Ob Umzug ins Pflegeheim, ..."
-            }
-          ]
-        },
-        {
-          "query": "Entrümpelung Baden-Baden",
-          "city": "Baden-Baden",
-          "service": "Entrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Koc Entrümpelung&Umzüge",
-              "rating": 5,
-              "reviews": 28,
-              "address": "Breslauer Str. 13, 76532 Baden-Baden",
-              "website": "https://www.xn--entrmpelungbaden-baden-vlc.de/"
-            },
-            {
-              "name": "Mehmeti Entrümpelung",
-              "rating": 5,
-              "reviews": 28,
-              "address": "Eberbachstraße 19, 76532 Baden-Baden",
-              "website": ""
-            },
-            {
-              "name": "Umzüge & Entrümpelungen Neibert",
-              "rating": 4.9,
-              "reviews": 107,
-              "address": "Baden-Baden DE, Im Weingarten 51, 76547 Sinzheim",
-              "website": "https://www.neibert.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Entrümpelung in Baden-Baden (29 Treffer) - Gelbe Seiten",
-              "link": "https://www.gelbeseiten.de/branchen/entr%C3%BCmpelung/baden-baden",
-              "snippet": "Entrümpelung in Baden-Baden (29 Treffer) · Licht + Hoffnung e.V. · RuckZuck Haushaltsauflösung · Braun Gerüstbau · Anglo's Entrümpelungen · Angelo's ..."
-            },
-            {
-              "title": "Entrümpelungen - Baden-Baden - Umzugsunternehmen | Neibert",
-              "link": "https://neibert.de/entruempelungen.html",
-              "snippet": "Rufen Sie einfach an unter Telefon 07221 / 943 040 9 oder senden Sie uns eine E-Mail. So wissen Sie bereits vor der Entrümpelung, welche Kosten ..."
-            },
-            {
-              "title": "Entrümpelung, Haushaltsauflösung und Räumungen in Baden-Baden",
-              "link": "https://dieruempelcrew.de/haushaltsaufloesung-baden-baden/",
-              "snippet": "Wir übernehmen Entrümpelungen in Baden-Baden zuverlässig und flexibel – unabhängig davon, ob es sich um eine kleinere Räumung oder umfangreichere Arbeiten an ..."
-            }
-          ]
-        },
-        {
-          "query": "Haushaltsauflösung Baden-Baden",
-          "city": "Baden-Baden",
-          "service": "Haushaltsauflösung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Mehmeti Entrümpelung",
-              "rating": 5,
-              "reviews": 28,
-              "address": "Eberbachstraße 19, 76532 Baden-Baden",
-              "website": ""
-            },
-            {
-              "name": "Fischer & Klein Seniorenumzüge und Entrümpelungen",
-              "rating": 5,
-              "reviews": 7,
-              "address": "Große Dollenstraße 29, 76530 Baden-Baden",
-              "website": "http://www.fischerundklein.de/"
-            },
-            {
-              "name": "Koc Entrümpelung&Umzüge",
-              "rating": 5,
-              "reviews": 28,
-              "address": "Breslauer Str. 13, 76532 Baden-Baden",
-              "website": "https://www.xn--entrmpelungbaden-baden-vlc.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Haushaltsauflösung in Baden-Baden | kleinanzeigen.de",
-              "link": "https://www.kleinanzeigen.de/s-baden-baden/haushaltsaufl%C3%B6sung/k0l9045",
-              "snippet": "Wir von FLEX Dienstleistungen bieten Entrümpelungen und komplette Haushaltsauflösungen in Bruchsal und Umgebung an. Unsere Leistungen:<... VB. Umzug ..."
-            },
-            {
-              "title": "Entrümpelung, Haushaltsauflösung und Räumungen in Baden-Baden",
-              "link": "https://dieruempelcrew.de/haushaltsaufloesung-baden-baden/",
-              "snippet": "Wir übernehmen Entrümpelungen in Baden-Baden zuverlässig und flexibel – unabhängig davon, ob es sich um eine kleinere Räumung oder umfangreichere Arbeiten an ..."
-            },
-            {
-              "title": "Entrümpelung in Baden-Baden (29 Treffer) - Gelbe Seiten",
-              "link": "https://www.gelbeseiten.de/branchen/entr%C3%BCmpelung/baden-baden",
-              "snippet": "Entrümpelung in Baden-Baden (29 Treffer) · Licht + Hoffnung e.V. · RuckZuck Haushaltsauflösung · Braun Gerüstbau · Anglo's Entrümpelungen · Angelo's ..."
-            }
-          ]
-        },
-        {
-          "query": "Entrümpelung Karlsruhe",
-          "city": "Karlsruhe",
-          "service": "Entrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Rümpelprofi24",
-              "rating": 5,
-              "reviews": 253,
-              "address": "Schneidemühler Str. 20 b, 76139 Karlsruhe",
-              "website": "https://booking.ruempelprofi24.de/"
-            },
-            {
-              "name": "Tina Entrümpelung",
-              "rating": 4.9,
-              "reviews": 169,
-              "address": "Secondhand Shop Tina, Entrümpelungen Tina, Marienstraße 36, 76137 Karlsruhe",
-              "website": "https://tina-entruempelung.de/"
-            },
-            {
-              "name": "Heinzis Entrümpelungen Karlsruhe",
-              "rating": 4.8,
-              "reviews": 50,
-              "address": "Zur Seeplatte 13, 76228 Karlsruhe",
-              "website": "https://www.heinzis.info/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Entrümpelung Karlsruhe | TINA – fair & nachhaltig",
-              "link": "https://tina-entruempelung.de/",
-              "snippet": "Wir entrümpeln Wohnung, Lagerhalle, Keller oder Arztpraxis - professionell, effizient und selbstverständlich besenrein. Maßgeschneiderte Lösungen für private ..."
-            },
-            {
-              "title": "Start - Entrümpelungen & Immobilienvermarktung",
-              "link": "https://rohrer-karlsruhe.de/",
-              "snippet": "Im Großraum Karlsruhe – Pforzheim und dessen Umkreis führen wir für Sie Haushaltsauflösungen und Entrümpelungen fachgerecht und besenrein durch."
-            },
-            {
-              "title": "Haushaltsauflösung & Entrümpelung Karlsruhe | Zum Festpreis",
-              "link": "https://www.ruempelprofi24.de/karlsruhe/",
-              "snippet": "Haushaltsauflösung & Entrümpelung in Karlsruhe. Wir bieten zuverlässigen Service mit Festpreis, kostenloser Besichtigung. Jetzt unverbindlich anfragen!"
-            }
-          ]
-        },
-        {
-          "query": "Haushaltsauflösung Karlsruhe",
-          "city": "Karlsruhe",
-          "service": "Haushaltsauflösung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Rümpelprofi24",
-              "rating": 5,
-              "reviews": 253,
-              "address": "Schneidemühler Str. 20 b, 76139 Karlsruhe",
-              "website": "https://booking.ruempelprofi24.de/"
-            },
-            {
-              "name": "Rümpel Büchler – Entrümpelung & Haushaltsauflösung.",
-              "rating": 5,
-              "reviews": 12,
-              "address": "Eugen-Geck-Straße 8/d, 76189 Karlsruhe",
-              "website": "http://www.xn--rmpel-bchler-dlbg.de/"
-            },
-            {
-              "name": "GSA Entrümpelungen & Haushaltsauflösung",
-              "rating": 5,
-              "reviews": 42,
-              "address": "Rüppurrer Str. 56, 76137 Karlsruhe-Südstadt",
-              "website": "http://gsakarlsruhe.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Haushaltsauflösung in Karlsruhe | kleinanzeigen.de",
-              "link": "https://www.kleinanzeigen.de/s-karlsruhe/haushaltsaufl%C3%B6sung/k0l9186",
-              "snippet": "Wir übernehmen Entrümpelungen und Wohnungsauflösungen in Kraichtal sowie im Umkreis von ca. 90 km – darunter Karlsruhe, Pforzheim, Heilbronn... VB."
-            },
-            {
-              "title": "Haushaltsauflösung & Entrümpelung Karlsruhe | Zum Festpreis",
-              "link": "https://www.ruempelprofi24.de/karlsruhe/",
-              "snippet": "Haushaltsauflösung & Entrümpelung in Karlsruhe. Wir bieten zuverlässigen Service mit Festpreis, kostenloser Besichtigung. Jetzt unverbindlich anfragen!"
-            },
-            {
-              "title": "Entrümpelung, Haushaltsauflösung, Entsorgung Graf Karlsruhe",
-              "link": "https://www.graf1plus1.de/",
-              "snippet": "Professionelle Entrümpelung Karlsruhe: Haushaltsauflösung und Wohnungsauflösungen mit Entsorgung Graf. Schnell und diskret. ☎️ 0157 38916571."
-            }
-          ]
-        },
-        {
-          "query": "Entrümpelung Gaggenau",
-          "city": "Gaggenau",
-          "service": "Entrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": true,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Daniels Entrümpelungen und Haushaltsauflösungen",
-              "rating": 5,
-              "reviews": 39,
-              "address": "Haydnstraße 6, 76571 Gaggenau-Ottenau",
-              "website": "http://xn--daniels-entrmpelungen-kic.de/"
-            },
-            {
-              "name": "PP-Entrümpelung",
-              "rating": 5,
-              "reviews": 13,
-              "address": "Bismarckstraße 84, 76571 Gaggenau",
-              "website": ""
-            },
-            {
-              "name": "Serkan Elcik - Entrümpelungen & Haushaltsauflösungen",
-              "rating": 5,
-              "reviews": 86,
-              "address": "Bahnhofstraße 35, 76316 Malsch",
-              "website": "https://www.elcik-entruempelungen.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Entrümpelung in Gaggenau – Vor Ort von Rudi Rümpel",
-              "link": "https://gaggenau.rudi-ruempel.de/",
-              "snippet": "Wir übernehmen für Sie Entrümpelungen, Haushaltsauflösungen, Wohnungsauflösungen und Tatortreinigungen – einfühlsam, diskret und kostengünstig. Dabei ..."
-            },
-            {
-              "title": "PP-Entrümpelung | Gaggenau - Facebook",
-              "link": "https://www.facebook.com/ppentruempelung/?locale=de_DE",
-              "snippet": "Wir arbeiten schnell, sauber und zuverlässig. •Entrümpelung von Schuppen , Dachböden, Keller, Garagen usw. •Haushaltsauflösung •Umzüge (europaweit) •Transporte ..."
-            },
-            {
-              "title": "- STARTSEITE",
-              "link": "https://xn--daniels-entrmpelungen-kic.de/STARTSEITE/",
-              "snippet": "Ihr starker und Zuverlässiger Partner rund um Entrümpelungen, Umzüge, Haushaltsauflösungen und Transporte. Fachgerechte Entsorgung der Umwelt zu Liebe ist uns ..."
-            }
-          ]
-        },
-        {
-          "query": "Entrümpelung Bühl",
-          "city": "Bühl",
-          "service": "Entrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Szabo Entrümpelung",
-              "rating": 5,
-              "reviews": 8,
-              "address": "Büchelbachstraße 51A, 77830 Bühlertal",
-              "website": "https://www.szaboentruempelung.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Entrümpelung Bühl - Platzmeister",
-              "link": "https://platz-meister.de/standort/entruempelung-buehl/",
-              "snippet": "Wir übernehmen für Sie die Entrümpelung inklusive der Entsorgung für Objekte in Bühl & Umgebung!"
-            },
-            {
-              "title": "Entrümpelung Bühl | Zum Festpreis - Rümpelprofi24",
-              "link": "https://www.ruempelprofi24.de/entruempelung-buehl/",
-              "snippet": "Entrümpelungen in Bühl sind wir von Rümpelprofi24 zuständig für das Aufräumen und Entsorgen von unerwünschten Gegenständen und Abfällen in Wohnungen, Häusern, ..."
-            },
-            {
-              "title": "Szabo Entrümpelung – Entrümpelungsservice",
-              "link": "https://szaboentruempelung.de/",
-              "snippet": "Wir sind stolz darauf, Ihnen eine erstklassige und zuverlässige Dienstleistung für Ihre Entrümpelungsbedürfnisse in Bühl und in 100 km Umkreis anzubieten."
-            }
-          ]
-        },
-        {
-          "query": "Entrümpelung Ettlingen",
-          "city": "Ettlingen",
-          "service": "Entrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Zack Dienstleistungen - Haushaltsauflösung Ettlingen Karlsruhe",
-              "rating": 5,
-              "reviews": 3,
-              "address": "",
-              "website": ""
-            },
-            {
-              "name": "Serkan Elcik - Entrümpelungen & Haushaltsauflösungen",
-              "rating": 5,
-              "reviews": 86,
-              "address": "",
-              "website": ""
-            },
-            {
-              "name": "ZACKaufZACK",
-              "rating": 4.8,
-              "reviews": 45,
-              "address": "Durlacher Str. 5",
-              "website": ""
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "ZACKaufZACK: Haushaltsauflösung und Entrümpelung in Karlsruhe ...",
-              "link": "https://www.zackaufzack.de/",
-              "snippet": "Ihr Partner für besenreine Haushaltsauflösungen und Entrümpelungen in Karlsruhe, Ettlingen und Umgebung. Haushaltsauflösung vom Profi ..."
-            },
-            {
-              "title": "Haushaltsauflösung & Entrümpelung in Karlsruhe & Umgebung",
-              "link": "https://www.zackaufzack.de/haushaltsaufloesung-karlsruhe/",
-              "snippet": "Wir lösen Haushalte auf im Großraum Karlsruhe und Ettlingen sowie in Baden-Baden, Rastatt, Waldbronn, Durlach, Rüppurr, Marxzell, Malsch, Karlsbad, ..."
-            },
-            {
-              "title": "Entrümpelung Ettlingen - Platzmeister",
-              "link": "https://platz-meister.de/standort/entruempelung-ettlingen/",
-              "snippet": "Wir übernehmen für Sie die Entrümpelung inklusive der Entsorgung für Objekte in Ettlingen & Umgebung!"
-            }
-          ]
-        },
-        {
-          "query": "Kellerentrümpelung Rastatt",
-          "city": "Rastatt",
-          "service": "Kellerentrümpelung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [
-            {
-              "name": "Rümpelprofi24",
-              "rating": 5,
-              "reviews": 45,
-              "address": "Gartenstraße 40, 76437 Rastatt",
-              "website": "https://www.ruempelprofi24.de/rastatt/"
-            },
-            {
-              "name": "MBA Entrümpelung",
-              "rating": 5,
-              "reviews": 2,
-              "address": "Herrenstraße 39, 76437 Rastatt",
-              "website": "https://www.mbaentrumpelunginrastatt.de/"
-            },
-            {
-              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
-              "rating": 5,
-              "reviews": 113,
-              "address": "Gartenstraße 1a, 76467 Bietigheim",
-              "website": "https://www.dieruempelcrew.de/"
-            }
-          ],
-          "topOrganic": [
-            {
-              "title": "Startseite - Hoffmann Entrümpelung – Ihr zuverlässiger Partner für ...",
-              "link": "https://hoffmannentruempelung.de/",
-              "snippet": "Als erfahrenes Familienunternehmen bieten wir Ihnen professionelle Entrümpelungs- und Gebäude-reinigungsdienste in Rastatt, Karlsruhe, Bühl und Umgebung. Ob ..."
-            },
-            {
-              "title": "Haushaltsauflösung & Entrümpelung in Rastatt mit Festpreis!",
-              "link": "https://www.ruempelprofi24.de/rastatt/",
-              "snippet": "Haushaltsauflösung & Entrümpelung in Rastatt. ✓Wohnungsauflösung✓Sperrmüll ✓Entrümpelungen ✓Ihr Fachbetrieb aus Rastatt. ☎️ 07222/4013600."
-            },
-            {
-              "title": "Entrümpelung Rastatt – Preise transparent & fair - PlatzMacher",
-              "link": "https://platz-macher.de/entruempelung/rastatt/",
-              "snippet": "Entrümpelung Rastatt am Residenzschloss & Murgtal: Haushaltsauflösung, Messie Wohnung entrümpeln – schnelle Termine, klare Konditionen."
-            }
-          ]
-        },
-        {
-          "query": "Gewerberäumung Rastatt",
-          "city": "Rastatt",
-          "service": "Gewerberäumung",
-          "position": null,
-          "positionPrev": null,
-          "inLocalPack": false,
-          "inLocalPackPrev": false,
-          "competitors": [],
-          "topOrganic": [
-            {
-              "title": "Gewerberäumung Rastatt – Festpreis - Rohrer Immobilien",
-              "link": "https://www.rohrer-immo.de/gewerberaeumungen/regionen/rastatt",
-              "snippet": "In Rastatt räumen wir Ladenflächen und Büros in der Innenstadt sowie Werkstätten, Lager und Betriebsflächen in Niederbühl, Ottersdorf, Plittersdorf und …"
-            },
-            {
-              "title": "Messie-Räumung Rastatt – diskret - Rohrer Immobilien GmbH",
-              "link": "https://www.rohrer-immo.de/messie-raeumungen/regionen/rastatt",
-              "snippet": "Wir räumen in Rastatt ohne Wertung, einfühlsam und diskret – nach kostenloser Besichtigung mit verbindlichem Festpreis. Messie-Räumung. Messie-Räumung in ..."
-            },
-            {
-              "title": "313 Immobilien in Rastatt (76437), Rastatt - Immowelt",
-              "link": "https://www.immowelt.de/suche/mk/immobilien/baden-wurttemberg/rastatt-76437/ad08de5635",
-              "snippet": "Im Sirius Business Park Rastatt bieten wir Ihnen eine Vielzahl an Gewerbeimmobilien: die Auswahl umfasst moderne Büros, geräumige Lagerflächen und ..."
-            }
-          ]
-        }
-      ],
-      "competitorList": [
-        {
-          "name": "Rümpelprofi24",
-          "rating": 5,
-          "reviews": 45,
-          "address": "Gartenstraße 40, 76437 Rastatt",
-          "website": "https://www.ruempelprofi24.de/rastatt/",
-          "appearsFor": [
-            "Entrümpelung Rastatt",
-            "Haushaltsauflösung Rastatt",
-            "Wohnungsauflösung Rastatt",
-            "Entrümpelung Karlsruhe",
-            "Haushaltsauflösung Karlsruhe",
-            "Kellerentrümpelung Rastatt"
-          ],
-          "reviewsPrev": 40,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
-          "rating": 5,
-          "reviews": 113,
-          "address": "Gartenstraße 1a, 76467 Bietigheim",
-          "website": "https://www.dieruempelcrew.de/",
-          "appearsFor": [
-            "Entrümpelung Rastatt",
-            "Haushaltsauflösung Rastatt",
-            "Wohnungsauflösung Rastatt",
-            "Kellerentrümpelung Rastatt"
-          ],
-          "reviewsPrev": 114,
-          "ratingPrev": 5
-        },
-        {
-          "name": "MBA Entrümpelung",
-          "rating": 5,
-          "reviews": 2,
-          "address": "Herrenstraße 39, 76437 Rastatt",
-          "website": "https://www.mbaentrumpelunginrastatt.de/",
-          "appearsFor": [
-            "Entrümpelung Rastatt",
-            "Haushaltsauflösung Rastatt",
-            "Wohnungsauflösung Rastatt",
-            "Kellerentrümpelung Rastatt"
-          ],
-          "reviewsPrev": 2,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Koc Entrümpelung&Umzüge",
-          "rating": 5,
-          "reviews": 28,
-          "address": "Breslauer Str. 13, 76532 Baden-Baden",
-          "website": "https://www.xn--entrmpelungbaden-baden-vlc.de/",
-          "appearsFor": [
-            "Entrümpelung Baden-Baden",
-            "Haushaltsauflösung Baden-Baden"
-          ],
-          "reviewsPrev": null,
-          "ratingPrev": null
-        },
-        {
-          "name": "Mehmeti Entrümpelung",
-          "rating": 5,
-          "reviews": 28,
-          "address": "Eberbachstraße 19, 76532 Baden-Baden",
-          "website": "",
-          "appearsFor": [
-            "Entrümpelung Baden-Baden",
-            "Haushaltsauflösung Baden-Baden"
-          ],
-          "reviewsPrev": 28,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Serkan Elcik - Entrümpelungen & Haushaltsauflösungen",
-          "rating": 5,
-          "reviews": 86,
-          "address": "Bahnhofstraße 35, 76316 Malsch",
-          "website": "https://www.elcik-entruempelungen.de/",
-          "appearsFor": [
-            "Entrümpelung Gaggenau",
-            "Entrümpelung Ettlingen"
-          ],
-          "reviewsPrev": 85,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Umzüge & Entrümpelungen Neibert",
-          "rating": 4.9,
-          "reviews": 107,
-          "address": "Baden-Baden DE, Im Weingarten 51, 76547 Sinzheim",
-          "website": "https://www.neibert.de/",
-          "appearsFor": [
-            "Entrümpelung Baden-Baden"
-          ],
-          "reviewsPrev": 107,
-          "ratingPrev": 4.9
-        },
-        {
-          "name": "Fischer & Klein Seniorenumzüge und Entrümpelungen",
-          "rating": 5,
-          "reviews": 7,
-          "address": "Große Dollenstraße 29, 76530 Baden-Baden",
-          "website": "http://www.fischerundklein.de/",
-          "appearsFor": [
-            "Haushaltsauflösung Baden-Baden"
-          ],
-          "reviewsPrev": 7,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Tina Entrümpelung",
-          "rating": 4.9,
-          "reviews": 169,
-          "address": "Secondhand Shop Tina, Entrümpelungen Tina, Marienstraße 36, 76137 Karlsruhe",
-          "website": "https://tina-entruempelung.de/",
-          "appearsFor": [
-            "Entrümpelung Karlsruhe"
-          ],
-          "reviewsPrev": null,
-          "ratingPrev": null
-        },
-        {
-          "name": "Heinzis Entrümpelungen Karlsruhe",
-          "rating": 4.8,
-          "reviews": 50,
-          "address": "Zur Seeplatte 13, 76228 Karlsruhe",
-          "website": "https://www.heinzis.info/",
-          "appearsFor": [
-            "Entrümpelung Karlsruhe"
-          ],
-          "reviewsPrev": null,
-          "ratingPrev": null
-        },
-        {
-          "name": "Rümpel Büchler – Entrümpelung & Haushaltsauflösung.",
-          "rating": 5,
-          "reviews": 12,
-          "address": "Eugen-Geck-Straße 8/d, 76189 Karlsruhe",
-          "website": "http://www.xn--rmpel-bchler-dlbg.de/",
-          "appearsFor": [
-            "Haushaltsauflösung Karlsruhe"
-          ],
-          "reviewsPrev": null,
-          "ratingPrev": null
-        },
-        {
-          "name": "GSA Entrümpelungen & Haushaltsauflösung",
-          "rating": 5,
-          "reviews": 42,
-          "address": "Rüppurrer Str. 56, 76137 Karlsruhe-Südstadt",
-          "website": "http://gsakarlsruhe.de/",
-          "appearsFor": [
-            "Haushaltsauflösung Karlsruhe"
-          ],
-          "reviewsPrev": null,
-          "ratingPrev": null
-        },
-        {
-          "name": "Daniels Entrümpelungen und Haushaltsauflösungen",
-          "rating": 5,
-          "reviews": 39,
-          "address": "Haydnstraße 6, 76571 Gaggenau-Ottenau",
-          "website": "http://xn--daniels-entrmpelungen-kic.de/",
-          "appearsFor": [
-            "Entrümpelung Gaggenau"
-          ],
-          "reviewsPrev": 39,
-          "ratingPrev": 5
-        },
-        {
-          "name": "PP-Entrümpelung",
-          "rating": 5,
-          "reviews": 13,
-          "address": "Bismarckstraße 84, 76571 Gaggenau",
-          "website": "",
-          "appearsFor": [
-            "Entrümpelung Gaggenau"
-          ],
-          "reviewsPrev": 13,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Szabo Entrümpelung",
-          "rating": 5,
-          "reviews": 8,
-          "address": "Büchelbachstraße 51A, 77830 Bühlertal",
-          "website": "https://www.szaboentruempelung.de/",
-          "appearsFor": [
-            "Entrümpelung Bühl"
-          ],
-          "reviewsPrev": 8,
-          "ratingPrev": 5
-        },
-        {
-          "name": "Zack Dienstleistungen - Haushaltsauflösung Ettlingen Karlsruhe",
-          "rating": 5,
-          "reviews": 3,
-          "address": "",
-          "website": "",
-          "appearsFor": [
-            "Entrümpelung Ettlingen"
-          ],
-          "reviewsPrev": 3,
-          "ratingPrev": 5
-        },
-        {
-          "name": "ZACKaufZACK",
-          "rating": 4.8,
-          "reviews": 45,
-          "address": "Durlacher Str. 5",
-          "website": "",
-          "appearsFor": [
-            "Entrümpelung Ettlingen"
-          ],
-          "reviewsPrev": 45,
-          "ratingPrev": 4.8
-        }
-      ]
-    },
-    {
       "date": "2026-09-28",
       "keywords": [
         {
@@ -9980,6 +9203,835 @@
           ],
           "reviewsPrev": 1,
           "ratingPrev": 5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "keywords": [
+        {
+          "query": "Entrümpelung Rastatt",
+          "city": "Rastatt",
+          "service": "Entrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 57,
+              "address": "Gartenstraße 40, 76437 Rastatt",
+              "website": "https://www.google.com/goto?url=CAESnAEBxCJF1wB-Dt5pd3WRCwGVamQWv0ImuM_HozL7oj0ASY5qZaZdOZHPxuSviflkXAYN1ZJJTL82uvR0fY7kZ_EDy1JsjxJujkb1n9h7ztCU39ViEOpEzLvYCCYEQbhtBvH5MwKg--Dwct5YhvjszSBmSGBpYi8hNi7DSqxQM0H4X4RaMrl2-sdknjLDtMMkFyxmanSfZPqmmK2VLmk"
+            },
+            {
+              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
+              "rating": 5,
+              "reviews": 114,
+              "address": "Gartenstraße 1a, 76467 Bietigheim",
+              "website": "https://www.dieruempelcrew.de/"
+            },
+            {
+              "name": "Hoffmann Entrümpelung",
+              "rating": 5,
+              "reviews": 24,
+              "address": "",
+              "website": "https://www.google.com/goto?url=CAESXQHEIkXXDGAZJidOl4wzcrfb1R5Z2Jx_oNQO3zpi7iRbjujejhesYm2PoYAwqkmYR7ruy1sNkiU2JsYgO35ikpoazeduWv4RAtXngv-kuZ3evjLOhNAOyb8Z9n72YQ"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Wohnungsauflösung für Mieter & Vermieter – Besenreine Übergabe",
+              "link": "https://www.easy-entsorgen.de/leistungen/wohnungsaufloesung/",
+              "snippet": "Ihr Ratgeber für eine stressfreie Wohnungsauflösung im Landkreis Rastatt & Ortenaukreis. Bei einer Wohnungsauflösung steht meist die termingerechte Rückgabe ..."
+            },
+            {
+              "title": "Top 10 Entrümpelungsfirmen in Strasburg",
+              "link": "https://trustlocal.de/mecklenburg-vorpommern/strasburg/entrumpelung/",
+              "snippet": "Entrümpelung in Strasburg gesucht? Unsere Liste der Top 10 Fachleute mit 725 Bewertungen unterstützt Sie bei der Wahl eines passenden Experten."
+            },
+            {
+              "title": "Müller Entrümpelung in Rastede: Haushaltsauflösungen günstig ...",
+              "link": "https://www.mueller-entruempelung.de/rastede",
+              "snippet": "Müller Entrümpelung ist Ihr Experte in Rastede ☎ 0163 - 16 70 877 ☎ für Haushaltsauflösungen, Firmenauflösungen und bei der Räumung von Messie-Wohnungen."
+            }
+          ]
+        },
+        {
+          "query": "Haushaltsauflösung Rastatt",
+          "city": "Rastatt",
+          "service": "Haushaltsauflösung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 57,
+              "address": "Gartenstraße 40, 76437 Rastatt",
+              "website": "https://www.google.com/goto?url=CAESnAEBxCJF14LDdD1ricx-JuvXCL0OgfJyB-XhlCaxMeB-BaGR3YuoTKn_nke4zouQLy_fnxOnCrK6kVyorUskPYiYl5OuJUxYNWRZKTVpy40l-wfLnHkpwJ5MwGMejd6txZlhRtQTl63fqxcpCY1licrwS0Y46jtgPjtt-FSnhyYSwNRj4TvVkhugcLbSAIUZwJRUNtP33ZZBTttu3sY"
+            },
+            {
+              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
+              "rating": 5,
+              "reviews": 114,
+              "address": "Gartenstraße 1a, 76467 Bietigheim",
+              "website": "https://www.dieruempelcrew.de/"
+            },
+            {
+              "name": "Hoffmann Entrümpelung",
+              "rating": 5,
+              "reviews": 24,
+              "address": "",
+              "website": "https://www.google.com/goto?url=CAESXQHEIkXXqVWA3JnPPuRpS5kjYebfXC_MYP0pkCQpxHTX834WbqHAynL6IOCc5qmgCPgUVDkyNhyjuYGh824b8k6wgmZN5__4a_R7P5ajv-ag-zq4Fkhm7tXxcYIkyg"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Wohnungsauflösungen und Entrümpelungen in Abstatt",
+              "link": "https://fuerst-schaedlingsbekaempfung.de/servicegebiete/abstatt/wohnungsaufloesung-entruempelung",
+              "snippet": "Haushalts-/Wohnungsauflösung sowie Entrümpelung durch professionelle Kammerjäger im Raum Abstatt - Rufen Sie an: (0800) 244 14 14."
+            },
+            {
+              "title": "24/7 Dienstleistungsfirma | Immboilienservice",
+              "link": "https://www.24-7dienstleistungsfirma.de/",
+              "snippet": "Unsere 24/7 Dienstleistungsfirma bietet Ihnen professionelle Gebäudereinigung in Rastatt und zuverlässige Services rund um die Uhr. Erfahren Sie mehr über ..."
+            },
+            {
+              "title": "Lagerraum mieten in Rastatt bei Werner Klumpp GmbH ...",
+              "link": "https://www.extraraum.de/standorte/lagerraum/werner-klumpp-gmbh-m%C3%B6belspedition-76437-rastatt-42.html",
+              "snippet": "Wir von der Werner Klumpp GmbH Möbelspedition sind Ihre Ansprechpartner zum Thema Lagerraum mieten in Rastatt und Umgebung. Als zertifizierter Extraraum ..."
+            }
+          ]
+        },
+        {
+          "query": "Wohnungsauflösung Rastatt",
+          "city": "Rastatt",
+          "service": "Wohnungsauflösung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 57,
+              "address": "Gartenstraße 40, 76437 Rastatt",
+              "website": "https://www.ruempelprofi24.de/rastatt/?utm_source=google&utm_medium=gbp&utm_campaign=gbp-rastatt"
+            },
+            {
+              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
+              "rating": 5,
+              "reviews": 114,
+              "address": "Gartenstraße 1a, 76467 Bietigheim",
+              "website": "https://www.google.com/goto?url=CAESWgHEIkXXRv5EBAfYKS-drvoDkAAJ3hi2tNfFFOc1k3O3h55zrLi4N_SEnqQoPfEXLJBWNOAd44aEyJJeUCd0vzsjoeQNLkVsg0uTxSSUPkeLFmX1RBX6azk80g"
+            },
+            {
+              "name": "Hoffmann Entrümpelung",
+              "rating": 5,
+              "reviews": 24,
+              "address": "",
+              "website": "https://www.google.com/goto?url=CAESXQHEIkXXLsh7NRQHlpvH0hIcK2pp6AlZTiC6ji8g5XdjYENzH_WoJ9LPqM9PC_wBJA74lYQMhFEYwXx51gniEBqtYxNjcQS8HbQeXjL3SyrUZmwfHodVD9mPvvN0Gw"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Umzugsunternehmen in Rastatt zu günstigen Preisen",
+              "link": "https://www.umzug-regional.de/Umzugsfirmen/rastatt",
+              "snippet": "Günstige Umzugsunternehmen in Rastatt im Überblick · Werner Klumpp GmbH Möbelspedition · Fritz Setzer Umzüge · AS UMZUG & LOGISTIK e. K. · Ade Umzüge · Isaenco.e.K.."
+            },
+            {
+              "title": "„wohnungsauflösung“ in Dienstleistungen für Haus & Garten ...",
+              "link": "https://www.kleinanzeigen.de/s-dienstleistungen-haus-garten/kehl/wohnungsaufl%C3%B6sung/k0c239l8087?srsltid=AY6E961c6pai6T3SEFkmKBqWi8VO2gOFU-QW8pbgWu6pUhB8tMGI9MVb",
+              "snippet": "Professionelle Entrümpelung zum Festpreis, schnell & zuverlässig · Haushaltsauflösung - Entrümpelung & Geschäftsauflösung - Die Nr 1 in deiner Stadt ✓."
+            },
+            {
+              "title": "Wohnungsauflösung in Abstatt",
+              "link": "https://ruempelmaenner.de/Wohnungsaufloesung/Abstatt,,9.29026,49.06822,75.html",
+              "snippet": "Ihr Wohnungsauflösung-Dienstleister in der Nähe von Abstatt für Garagen, Dachböden, Keller oder Kellerräume, Häuser, Gartenhäuser oder Geräteschuppen, ..."
+            }
+          ]
+        },
+        {
+          "query": "Entrümpelung Baden-Baden",
+          "city": "Baden-Baden",
+          "service": "Entrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Umzüge & Entrümpelungen Neibert",
+              "rating": 5,
+              "reviews": 118,
+              "address": "Baden-Baden DE, Im Weingarten 51, 76547 Sinzheim",
+              "website": "https://www.neibert.de/"
+            },
+            {
+              "name": "Mehmeti Entrümpelung",
+              "rating": 5,
+              "reviews": 28,
+              "address": "Eberbachstraße 19, 76532 Baden-Baden",
+              "website": ""
+            },
+            {
+              "name": "Koc Entrümpelung&Haushaltsauflösung",
+              "rating": 5,
+              "reviews": 37,
+              "address": "Breslauer Str. 13, 76532 Baden-Baden",
+              "website": "https://www.google.com/goto?url=CAESZAHEIkXXkoil452wgA9Y3YYipAGbXuFJKi6Ky7fUCjAFE0R9_0NUByPqb3w2otf5DkHfl7GG1IFwnk3MRehXRkgH2of0hVgl0RtsTo_KzZ_GBY4cTHCYP2p77Reb04hhmsq0ZBY"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Entrümpelung in Sinzheim: Jetzt Profis finden!",
+              "link": "https://www.my-hammer.de/abriss-entsorgung/entruempelungsunternehmen-berufe/sinzheim",
+              "snippet": "Finden Sie geeignete Anbieter für die einfache Entrümpelung und Haushaltsauflösung in Sinzheim. Holen Sie einfach und schnell unverbindliche Angebote ein!"
+            },
+            {
+              "title": "Baden Württemberg - DIE FREISCHAUFLER",
+              "link": "https://freischaufler.de/region/baden-wuerttemberg/",
+              "snippet": "Entrümpelung in Baden-Württemberg: Schnell, günstig und zuverlässig. Freischaufler bietet fachgerechte Räumungen und kompetente Hilfe in Ihrer Region."
+            },
+            {
+              "title": "Entrümpelung Rastatt, Diskrete + Festpreis",
+              "link": "https://sumo-entruempelung.de/rastatt/",
+              "snippet": "SUMO Entrümpelung Rastatt inkl. Entsorgung ✓ Diskrete Entrümpelungsfirma ✓Wohnung ✓Keller ✓Haushalt ✓Firmen Besenreine ➫ Festpreis!"
+            }
+          ]
+        },
+        {
+          "query": "Haushaltsauflösung Baden-Baden",
+          "city": "Baden-Baden",
+          "service": "Haushaltsauflösung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Haushaltsauflösung Baden-Baden",
+              "rating": 5,
+              "reviews": 2,
+              "address": "Belchenstraße 17, 76532 Baden-Baden",
+              "website": "https://www.baden-baden-haushaltsaufloesung.de/"
+            },
+            {
+              "name": "Mehmeti Entrümpelung",
+              "rating": 5,
+              "reviews": 28,
+              "address": "Eberbachstraße 19, 76532 Baden-Baden",
+              "website": ""
+            },
+            {
+              "name": "Koc Entrümpelung&Haushaltsauflösung",
+              "rating": 5,
+              "reviews": 37,
+              "address": "Breslauer Str. 13, 76532 Baden-Baden",
+              "website": "https://www.google.com/goto?url=CAESZAHEIkXXVahvatDaopq6OwhISPgt79nQEfcBz93e5KHirzwL9nuQ94qssF0Lu1u_Or4gynWiLK7O2FsN21Dpq8LL43BXYFe63tVzLKvqi6BZEAtbFRoDH1C3TJKdmh4buvvDruk"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "„haushaltsauflösung“ in Baden-Baden",
+              "link": "https://www.kleinanzeigen.de/s-baden-baden/haushaltsaufl%C3%B6sung/k0l9045?srsltid=AY6E9625dYS_AG71TLDRaa7siIeaJOZSNfcCI_nhTPzh7pAWhM72ewxb",
+              "snippet": "Kleinanzeigen: Haushaltsauflösung - Jetzt in Baden-Baden finden oder inserieren! - kleinanzeigen.de."
+            },
+            {
+              "title": "Haushaltsauflösung Baden-Baden – Festpreis",
+              "link": "https://www.rohrer-immo.de/haushaltsaufloesungen/regionen/baden-baden",
+              "snippet": "Haushaltsauflösung in Baden-Baden anfragen Kostenlose Besichtigung, verbindlicher Festpreis, besenreine Übergabe – auf Wunsch kurzfristig."
+            },
+            {
+              "title": "Haushaltsauflösung und Entrümpelung Baden-Baden",
+              "link": "https://dieruempelcrew.de/haushaltsaufloesung-baden-baden/",
+              "snippet": "Haushaltsauflösung und Entrümpelung Baden-Baden gesucht? Die Rümpel Crew übernimmt Wohnungsauflösungen, Messie-Wohnungen und Firmenauflösungen."
+            }
+          ]
+        },
+        {
+          "query": "Entrümpelung Karlsruhe",
+          "city": "Karlsruhe",
+          "service": "Entrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Tina Entrümpelung",
+              "rating": 4.9,
+              "reviews": 171,
+              "address": "Secondhand Shop Tina, Entrümpelungen Tina, Marienstraße 36, 76137 Karlsruhe",
+              "website": "https://tina-entruempelung.de/"
+            },
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 271,
+              "address": "Schneidemühler Str. 20 b, 76139 Karlsruhe",
+              "website": "https://www.google.com/goto?url=CAESoAEBxCJF12iCrZlg3jIzCt8Z-WU5NxyW-XlAYUXKvJQDQ7oZap_FPm0upsfTrqHe-51pJemNjX7K-Fuy4Ah542YExNgG2Y86Ez1sd6zqtXxiIhljCYqWpBggR6a3m9OXOio8G2Ql4ypSj1_ASnp1Bxb0WUeBUx31AORHrQ31ep-RyNXOPLOBdOUfRD2TFcnO2-OnnY02_IvyeQkf6VdjDY64"
+            },
+            {
+              "name": "GSA Entrümpelungen & Haushaltsauflösung",
+              "rating": 5,
+              "reviews": 47,
+              "address": "Rüppurrer Str. 56, 76137 Karlsruhe-Südstadt",
+              "website": "https://www.google.com/goto?url=CAESUwHEIkXXhh2O4pWds2ISO2AzRIWNHq1D2d7T3mRglHMv8Bw-5q7Xc4E_0dmmBy0QltQUOQpn7fSWtECKNcHexUhlQjk-sm2ZCyD7kv8bX57fYaDT"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Entrümpelung Pforzheim",
+              "link": "https://entruempelungpforzheim.de/",
+              "snippet": "Für diese Seite sind keine Informationen verfügbar."
+            },
+            {
+              "title": "Heute durften wir für das #familienheimkarlsruhe in 4 Objekten ...",
+              "link": "https://www.facebook.com/www.dieruempelcrew.de/videos/heute-durften-wir-f%C3%BCr-das-familienheimkarlsruhe-in-4-objekten-die-keller-von-unn/1896918697675038/",
+              "snippet": "Heute durften wir für das #familienheimkarlsruhe in 4 Objekten die Keller von unnötigen Ballast befreien."
+            },
+            {
+              "title": "Tina Entrümpelung - Baden-Wurttemberg",
+              "link": "https://www.mapquest.com/de/baden-wurttemberg/tina-entrumpelung-804219708",
+              "snippet": "36 Marienstraße, Karlsruhe, Baden-Württemberg, 76137. Professional entrumpelung service. Hours. Closed until 7 am. Sun. 7 am - 10 pm."
+            }
+          ]
+        },
+        {
+          "query": "Haushaltsauflösung Karlsruhe",
+          "city": "Karlsruhe",
+          "service": "Haushaltsauflösung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 271,
+              "address": "Schneidemühler Str. 20 b, 76139 Karlsruhe",
+              "website": "https://www.ruempelprofi24.de/karlsruhe/?utm_source=google&utm_medium=gbp&utm_campaign=gbp-karlsruhe"
+            },
+            {
+              "name": "GSA Entrümpelungen & Haushaltsauflösung",
+              "rating": 5,
+              "reviews": 47,
+              "address": "Rüppurrer Str. 56, 76137 Karlsruhe-Südstadt",
+              "website": "https://www.google.com/goto?url=CAESUwHEIkXX0g3OqiPQjK90TVYggsZ1a8i_HO95Mu--QUcSvU_qV66GGAE5zYY52vGoabqUH6pTdmqsXGUZhzbrXUWDFSa3xG5zJ59IxAQjInF4q2CK"
+            },
+            {
+              "name": "Tina Entrümpelung",
+              "rating": 4.9,
+              "reviews": 171,
+              "address": "Secondhand Shop Tina, Entrümpelungen Tina, Marienstraße 36, 76137 Karlsruhe",
+              "website": "https://www.google.com/goto?url=CAESWgHEIkXXda6u1s9U_3V8T0hS_11CJX0ClftrX0Xguh2gJphikXVdE8eut1GY6nu5SvJJ6WZiSEkpHYRtMTVtXiDwfpZeH3EC18kXaEOA_Ku58KIk3EBEh9Kisg"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Rümpelprofi24 - Entrümpelungsservice in Karlsruhe",
+              "link": "https://www.blauarbeit.de/handwerker/karlsruhe/ruempelprofi24",
+              "snippet": "Willkommen bei Rümpelprofi24, Ihrem kompetenten Partner für professionelle Entrümpelungen und Umzüge in Karlsruhe und Umgebung."
+            },
+            {
+              "title": "SUMO Entrümpelung Karlsruhe Entrümpelungsfirma",
+              "link": "https://xn--sumoentrmpelungfilderstadt-5zc.weebly.com/blog/sumo-entrumpelung-karlsruhe-entrumpelungsfirma",
+              "snippet": "Wohnungsauflösung Karlsruhe, Haushaltsauflösung Karlsruhe oder einfach nur eine professionelle Entrümpelung Karlsruhe – egal, was bei Ihnen ..."
+            },
+            {
+              "title": "Firmenverzeichnis",
+              "link": "https://inteka.de/firmenverzeichnis/index.cfm?Eintrag=25564",
+              "snippet": "Djedovic Entrümpelungsbetrieb in 76137 Karlsruhe. Adresse: 76137 Karlsruhe (Südstadt) || Schützenstr. 4A Telefon: (0721) 49 97 53 45. Branche: Bauservice ..."
+            }
+          ]
+        },
+        {
+          "query": "Entrümpelung Gaggenau",
+          "city": "Gaggenau",
+          "service": "Entrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Daniels Entrümpelungen und Haushaltsauflösungen",
+              "rating": 5,
+              "reviews": 39,
+              "address": "Haydnstraße 6, 76571 Gaggenau-Ottenau",
+              "website": "https://www.google.com/goto?url=CAESXgHEIkXXt-i2AR1iLjYSlvM28lQZLXtT-OcdIQiLrN__S4kes4WrJ2YkpxqbHJJUnwb9_Z1N-JmMChmlhMIFszcPm_bvdCM99T65m2VHx8jmCHdOugW3SNm6V6Rt0QY"
+            },
+            {
+              "name": "PP-Entrümpelung",
+              "rating": 5,
+              "reviews": 13,
+              "address": "Bismarckstraße 84, 76571 Gaggenau",
+              "website": ""
+            },
+            {
+              "name": "Serkan Elcik - Entrümpelungen & Haushaltsauflösungen",
+              "rating": 5,
+              "reviews": 88,
+              "address": "Bahnhofstraße 35, 76316 Malsch",
+              "website": "https://www.elcik-entruempelungen.de/"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Entrümpelung in Gärtringen",
+              "link": "https://bb-entruempelung.de/regionen/gaertringen/",
+              "snippet": "Wir übernehmen Entrümpelung in den Regionen rund um Gärtringen an. KOSTENLOSEN Besichtigungstermin und mit einen preiswertem Pauschalpreis OHNE VERSTECKTE ..."
+            },
+            {
+              "title": "Entsorgung in Gaggenau jetzt finden!",
+              "link": "https://www.dastelefonbuch.de/Branchen/Entsorgung/Gaggenau",
+              "snippet": "Entsorgung in Gaggenau gesucht? Kostenlose Infos zu ✓ Öffnungszeiten ✓ Telefonnummern bei Ihrer Nr. 1 ☎ für regionale Adressen entdecken!"
+            },
+            {
+              "title": "Wohnungsauflösung für Mieter & Vermieter – Besenreine Übergabe",
+              "link": "https://www.easy-entsorgen.de/leistungen/wohnungsaufloesung/",
+              "snippet": "Easy-Entsorgen ist Ihr professioneller Ansprechpartner für Entrümpelung, Haushaltsauflösung, Wohnungsauflösung, Firmenauflösung & Messie-Wohnungen in ..."
+            }
+          ]
+        },
+        {
+          "query": "Entrümpelung Bühl",
+          "city": "Bühl",
+          "service": "Entrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Szabo Entrümpelung",
+              "rating": 5,
+              "reviews": 8,
+              "address": "Büchelbachstraße 51A, 77830 Bühlertal",
+              "website": "https://www.google.com/goto?url=CAESXgHEIkXX0LyRN9kDsjpnSCsCxb1T504Q9S-125h2-XOLSbXU7F0rbcWYgMnHtBfrgY79sBaTKOBC9MvjdYH4sgfFxNHaVg-VpoF1wWCFmtbCbZuFe6kVtzJWPpQuJSQ"
+            },
+            {
+              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
+              "rating": 5,
+              "reviews": 114,
+              "address": "Gartenstraße 1a, 76467 Bietigheim",
+              "website": "https://www.dieruempelcrew.de/"
+            },
+            {
+              "name": "Mehmeti Entrümpelung",
+              "rating": 5,
+              "reviews": 28,
+              "address": "Eberbachstraße 19, 76532 Baden-Baden",
+              "website": ""
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Name Last Modified Size",
+              "link": "https://entruempelung-buedingen.de/",
+              "snippet": "Index of /. Name · Last Modified · Size. Proudly Served by LiteSpeed Web Server at entruempelung-buedingen.de Port 443."
+            },
+            {
+              "title": "Entrümpelung Bendorf – Haushaltsauflösung & ...",
+              "link": "https://ruempelmeister-express.de/entruempelung-bendorf/",
+              "snippet": "Entrümpelung, Haushaltsauflösung & Wohnungsauflösung in Bendorf – Rümpel Meister Express ✓Festpreise ✓Schnell ✓Zuverlässig ✓Fachgerecht ☎ 0800 50 80 ..."
+            },
+            {
+              "title": "Entrümpelung Büdingen",
+              "link": "https://buedingen.stadt-dienst.de/entruempelung/",
+              "snippet": "Schnelle und Zuverlässige Entrümpelungen in Büdingen. zu fairen Preisen ab 500 €. Platz schaffen leicht gemacht. Mit unserem Entrümpelungsdienst in Büdingen ..."
+            }
+          ]
+        },
+        {
+          "query": "Entrümpelung Ettlingen",
+          "city": "Ettlingen",
+          "service": "Entrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Serkan Elcik - Entrümpelungen & Haushaltsauflösungen",
+              "rating": 5,
+              "reviews": 88,
+              "address": "Bahnhofstraße 35, 76316 Malsch",
+              "website": "https://www.elcik-entruempelungen.de/"
+            },
+            {
+              "name": "ZACKaufZACK",
+              "rating": 4.8,
+              "reviews": 46,
+              "address": "Durlacher Str. 5, 76275 Ettlingen",
+              "website": "https://www.google.com/goto?url=CAESVgHEIkXXtIeC__jiGevVyzKOFMId0ElY_dGr4zl8bzQ3VvDRifJCDA9gGhTvtF7zvFBBwwrlKU2r0WinX7k8QW532VQceiPcRTmYu3HmPjGg0Aj8XDBw"
+            },
+            {
+              "name": "Zack Dienstleistungen - Haushaltsauflösung Ettlingen Karlsruhe",
+              "rating": 5,
+              "reviews": 3,
+              "address": "Rheinstraße 19, 76275 Ettlingen",
+              "website": "https://www.google.com/goto?url=CAESXAHEIkXXF3l-_k0f6UFWN-nipOnK8tK60YBaO6RzggMvM9ZDNHq31ze62wMGAzmGHFRzOzkKzswuTQpcKPUzM1KY7Y1aSM9S3Tqgu-DtWnkFQMS4c8ELRGht8vR3"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Welcome to nginx!",
+              "link": "http://www.entruempelungen-karlsruhe.de/",
+              "snippet": "Welcome to nginx! If you see this page, the nginx web server is successfully installed and working. Further configuration is required."
+            },
+            {
+              "title": "#haushaltsauflösung #entrümpelungen ...",
+              "link": "https://www.facebook.com/www.dieruempelcrew.de/videos/haushaltsaufl%C3%B6sung-entr%C3%BCmpelungen-badenw%C3%BCrttemberg-schwarzwald/1002460302007496/",
+              "snippet": ""
+            },
+            {
+              "title": "Wohnungsauflösungen | Haus & Garten in Wimsheim (Baden- ...",
+              "link": "https://www.kleinanzeigen.de/s-haus-garten/wohnungsaufloesungen/c291l15291+dienstleistungen_haus_garten.art_s:wohnungsaufloesungen?srsltid=AY6E961z1_hRJigRdSbjyC--peTFpROPvvKGBoF1eM-TAvAOtqSrNGWV",
+              "snippet": "Sie möchten eine Wohnung, ein Haus oder einen Keller räumen lassen? Wir von SH-Gebäudedienstleistungen übernehmen Entrümpelungen und Haushal... 1 € VB."
+            }
+          ]
+        },
+        {
+          "query": "Kellerentrümpelung Rastatt",
+          "city": "Rastatt",
+          "service": "Kellerentrümpelung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 57,
+              "address": "Gartenstraße 40, 76437 Rastatt",
+              "website": "https://www.google.com/goto?url=CAESnAEBxCJF14q3eHtaEzwIBTPBdcAXGzzr_R_1D-0ARroqrV002y3TcwyTanrNfk6mM-s3MbXo_tG_uFGlVGxW9kw83JGpTO5OpSp7VzM_XKfqZqICyQXjooEidTBlggL0HpJ6OduC0gcArOFxWMUFoQ8Tiznx6MHFe2SHSaHTNiuyD_N4_l6InY4KIFh8p_blbi14DENtwYZR0SCuyIU"
+            },
+            {
+              "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
+              "rating": 5,
+              "reviews": 114,
+              "address": "Gartenstraße 1a, 76467 Bietigheim",
+              "website": "https://www.dieruempelcrew.de/"
+            },
+            {
+              "name": "MBA Entrümpelung",
+              "rating": 5,
+              "reviews": 8,
+              "address": "Herrenstraße 39, 76437 Rastatt",
+              "website": "https://www.google.com/goto?url=CAESZAHEIkXXxDXaR5oKZNImY0lCamKqQ9SvBmibqsVeLSGhOb7mvTxmR9UvKDEhEQkUxwFsg7EfUCNnTwSNSAp5XLhFJX9UB1teRXTDytl5Jsyyg6YLles2H7S4G3CzcrLMn5UJcZo"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Haushaltsauflösung & Entrümpelung Rastatt",
+              "link": "https://www.ruempelprofi24.de/rastatt/",
+              "snippet": "Haushaltsauflösung und Entrümpelung in Rastatt zum Festpreis: eigener Standort in der Gartenstraße, kostenlose Besichtigung, besenreine Übergabe."
+            },
+            {
+              "title": "Haushaltsauflösung Rastatt - wir Freischaufler räumen für Sie vor Ort !",
+              "link": "https://freischaufler.de/haushaltsaufloesung/rastatt/",
+              "snippet": "Gemeinsam mit Ihnen oder einem von Ihnen Beauftragten gehen wir durch das Räumungsobjekt wie z.B. Haus, Dachgeschoss, Keller, Garage oder die Wohnung und ..."
+            },
+            {
+              "title": "Haushaltsauflösung Rastatt – Festpreis",
+              "link": "https://www.rohrer-immo.de/haushaltsaufloesungen/regionen/rastatt",
+              "snippet": "Haushaltsauflösung und Entrümpelung in Rastatt. Wir räumen Wohnungen, Häuser, Keller, Dachböden, Garagen und Gewerbeflächen in Rastatt vollständig und ü ..."
+            }
+          ]
+        },
+        {
+          "query": "Gewerberäumung Rastatt",
+          "city": "Rastatt",
+          "service": "Gewerberäumung",
+          "position": null,
+          "positionPrev": null,
+          "inLocalPack": false,
+          "inLocalPackPrev": false,
+          "competitors": [
+            {
+              "name": "RA³ Gewerbeverein für Einwohner, Industrie und Handel in Rastatt e. V.",
+              "rating": 5,
+              "reviews": 1,
+              "address": "Westring 21/2, 76437 Rastatt",
+              "website": "http://rastatt-hoch-drei.de/"
+            },
+            {
+              "name": "Rümpelprofi24",
+              "rating": 5,
+              "reviews": 57,
+              "address": "Gartenstraße 40, 76437 Rastatt",
+              "website": "https://www.google.com/goto?url=CAESnAEBxCJF13awYj170alhGGlklaPssVV9lwJZczdssIHa_w0YCmEq5_l3OmUUTpLveEfc34UphbbrSlUQ097R862RvIwnRLfsW-SNMUH_O7oF0X8_YkMY7JQ2Xz8A6fZRyKQJxI0mBsjcmCHMjM3BLyMgsnwj-zlDB6hBo-3NQgDAjtJeEdO6Zr-p994ZEwbDLJt1V8xHaoeSGOViwsI"
+            },
+            {
+              "name": "Sirius Business Park Rastatt",
+              "rating": 4.7,
+              "reviews": 62,
+              "address": "Karlsruher Str. 31-33, 76437 Rastatt",
+              "website": "https://www.google.com/goto?url=CAESdAHEIkXXgkJnM4OPqTakH09ZjtIz32NBtGb35jh14irD0cV1sZnMUadRQvIwi5AeFHLihrf7UkeDU7a-UsFWTwLCQI4GUDr7ibfahDZ0Raoj-iA-ArEZW8q3pvwP-rDazUFmFkRKuboTuSGIMo8URncxljuP"
+            }
+          ],
+          "topOrganic": [
+            {
+              "title": "Gewerbe ummelden",
+              "link": "https://www.heroldstatt.de/rathaus-service/buerger-service/dienstleistungen/883/gewerbe-ummelden",
+              "snippet": "Sie sind verpflichtet, Ihr Gewerbe zum Zeitpunkt der Betriebsverlegung oder Änderung umzumelden. Wenn Sie den Gewerbegegenstand ändern oder erweitern, oder sich ..."
+            },
+            {
+              "title": "Gewerbe ummelden - Bürgerservice",
+              "link": "https://www.abstatt.de/rathaus-service/buergerservice/dienstleistungen-a-z?c7-item=18483439",
+              "snippet": "Sie sind verpflichtet, Ihr Gewerbe zum Zeitpunkt der Betriebsverlegung oder Änderung umzumelden. Wenn Sie den Gewerbegegenstand ändern oder erweitern, oder sich ..."
+            },
+            {
+              "title": "Einbrecher brechen in Rastatter Firma ein und stehlen Geld aus Tresor",
+              "link": "https://bnn.de/mittelbaden/rastatt/einbrecher-brechen-in-rastatter-firma-ein-und-stehlen-geld-aus-tresor",
+              "snippet": "Unbekannte haben in Rastatt ein Firmenbüro aufgebrochen. Ob ein Zusammenhang zu einem früheren Einbruch besteht, wird derzeit ermittelt."
+            }
+          ]
+        }
+      ],
+      "competitorList": [
+        {
+          "name": "Rümpelprofi24",
+          "rating": 5,
+          "reviews": 57,
+          "address": "Gartenstraße 40, 76437 Rastatt",
+          "website": "https://www.google.com/goto?url=CAESnAEBxCJF1wB-Dt5pd3WRCwGVamQWv0ImuM_HozL7oj0ASY5qZaZdOZHPxuSviflkXAYN1ZJJTL82uvR0fY7kZ_EDy1JsjxJujkb1n9h7ztCU39ViEOpEzLvYCCYEQbhtBvH5MwKg--Dwct5YhvjszSBmSGBpYi8hNi7DSqxQM0H4X4RaMrl2-sdknjLDtMMkFyxmanSfZPqmmK2VLmk",
+          "appearsFor": [
+            "Entrümpelung Rastatt",
+            "Haushaltsauflösung Rastatt",
+            "Wohnungsauflösung Rastatt",
+            "Entrümpelung Karlsruhe",
+            "Haushaltsauflösung Karlsruhe",
+            "Kellerentrümpelung Rastatt",
+            "Gewerberäumung Rastatt"
+          ],
+          "reviewsPrev": 56,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Die Rümpel Crew Haushaltsauflösung & Entrümpelung",
+          "rating": 5,
+          "reviews": 114,
+          "address": "Gartenstraße 1a, 76467 Bietigheim",
+          "website": "https://www.dieruempelcrew.de/",
+          "appearsFor": [
+            "Entrümpelung Rastatt",
+            "Haushaltsauflösung Rastatt",
+            "Wohnungsauflösung Rastatt",
+            "Entrümpelung Bühl",
+            "Kellerentrümpelung Rastatt"
+          ],
+          "reviewsPrev": 114,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Hoffmann Entrümpelung",
+          "rating": 5,
+          "reviews": 24,
+          "address": "",
+          "website": "https://www.google.com/goto?url=CAESXQHEIkXXDGAZJidOl4wzcrfb1R5Z2Jx_oNQO3zpi7iRbjujejhesYm2PoYAwqkmYR7ruy1sNkiU2JsYgO35ikpoazeduWv4RAtXngv-kuZ3evjLOhNAOyb8Z9n72YQ",
+          "appearsFor": [
+            "Entrümpelung Rastatt",
+            "Haushaltsauflösung Rastatt",
+            "Wohnungsauflösung Rastatt"
+          ],
+          "reviewsPrev": null,
+          "ratingPrev": null
+        },
+        {
+          "name": "Mehmeti Entrümpelung",
+          "rating": 5,
+          "reviews": 28,
+          "address": "Eberbachstraße 19, 76532 Baden-Baden",
+          "website": "",
+          "appearsFor": [
+            "Entrümpelung Baden-Baden",
+            "Haushaltsauflösung Baden-Baden",
+            "Entrümpelung Bühl"
+          ],
+          "reviewsPrev": 28,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Koc Entrümpelung&Haushaltsauflösung",
+          "rating": 5,
+          "reviews": 37,
+          "address": "Breslauer Str. 13, 76532 Baden-Baden",
+          "website": "https://www.google.com/goto?url=CAESZAHEIkXXkoil452wgA9Y3YYipAGbXuFJKi6Ky7fUCjAFE0R9_0NUByPqb3w2otf5DkHfl7GG1IFwnk3MRehXRkgH2of0hVgl0RtsTo_KzZ_GBY4cTHCYP2p77Reb04hhmsq0ZBY",
+          "appearsFor": [
+            "Entrümpelung Baden-Baden",
+            "Haushaltsauflösung Baden-Baden"
+          ],
+          "reviewsPrev": 37,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Tina Entrümpelung",
+          "rating": 4.9,
+          "reviews": 171,
+          "address": "Secondhand Shop Tina, Entrümpelungen Tina, Marienstraße 36, 76137 Karlsruhe",
+          "website": "https://tina-entruempelung.de/",
+          "appearsFor": [
+            "Entrümpelung Karlsruhe",
+            "Haushaltsauflösung Karlsruhe"
+          ],
+          "reviewsPrev": 171,
+          "ratingPrev": 4.9
+        },
+        {
+          "name": "GSA Entrümpelungen & Haushaltsauflösung",
+          "rating": 5,
+          "reviews": 47,
+          "address": "Rüppurrer Str. 56, 76137 Karlsruhe-Südstadt",
+          "website": "https://www.google.com/goto?url=CAESUwHEIkXXhh2O4pWds2ISO2AzRIWNHq1D2d7T3mRglHMv8Bw-5q7Xc4E_0dmmBy0QltQUOQpn7fSWtECKNcHexUhlQjk-sm2ZCyD7kv8bX57fYaDT",
+          "appearsFor": [
+            "Entrümpelung Karlsruhe",
+            "Haushaltsauflösung Karlsruhe"
+          ],
+          "reviewsPrev": 47,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Serkan Elcik - Entrümpelungen & Haushaltsauflösungen",
+          "rating": 5,
+          "reviews": 88,
+          "address": "Bahnhofstraße 35, 76316 Malsch",
+          "website": "https://www.elcik-entruempelungen.de/",
+          "appearsFor": [
+            "Entrümpelung Gaggenau",
+            "Entrümpelung Ettlingen"
+          ],
+          "reviewsPrev": 88,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Umzüge & Entrümpelungen Neibert",
+          "rating": 5,
+          "reviews": 118,
+          "address": "Baden-Baden DE, Im Weingarten 51, 76547 Sinzheim",
+          "website": "https://www.neibert.de/",
+          "appearsFor": [
+            "Entrümpelung Baden-Baden"
+          ],
+          "reviewsPrev": 120,
+          "ratingPrev": 4.9
+        },
+        {
+          "name": "Haushaltsauflösung Baden-Baden",
+          "rating": 5,
+          "reviews": 2,
+          "address": "Belchenstraße 17, 76532 Baden-Baden",
+          "website": "https://www.baden-baden-haushaltsaufloesung.de/",
+          "appearsFor": [
+            "Haushaltsauflösung Baden-Baden"
+          ],
+          "reviewsPrev": 2,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Daniels Entrümpelungen und Haushaltsauflösungen",
+          "rating": 5,
+          "reviews": 39,
+          "address": "Haydnstraße 6, 76571 Gaggenau-Ottenau",
+          "website": "https://www.google.com/goto?url=CAESXgHEIkXXt-i2AR1iLjYSlvM28lQZLXtT-OcdIQiLrN__S4kes4WrJ2YkpxqbHJJUnwb9_Z1N-JmMChmlhMIFszcPm_bvdCM99T65m2VHx8jmCHdOugW3SNm6V6Rt0QY",
+          "appearsFor": [
+            "Entrümpelung Gaggenau"
+          ],
+          "reviewsPrev": 39,
+          "ratingPrev": 5
+        },
+        {
+          "name": "PP-Entrümpelung",
+          "rating": 5,
+          "reviews": 13,
+          "address": "Bismarckstraße 84, 76571 Gaggenau",
+          "website": "",
+          "appearsFor": [
+            "Entrümpelung Gaggenau"
+          ],
+          "reviewsPrev": 13,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Szabo Entrümpelung",
+          "rating": 5,
+          "reviews": 8,
+          "address": "Büchelbachstraße 51A, 77830 Bühlertal",
+          "website": "https://www.google.com/goto?url=CAESXgHEIkXX0LyRN9kDsjpnSCsCxb1T504Q9S-125h2-XOLSbXU7F0rbcWYgMnHtBfrgY79sBaTKOBC9MvjdYH4sgfFxNHaVg-VpoF1wWCFmtbCbZuFe6kVtzJWPpQuJSQ",
+          "appearsFor": [
+            "Entrümpelung Bühl"
+          ],
+          "reviewsPrev": 8,
+          "ratingPrev": 5
+        },
+        {
+          "name": "ZACKaufZACK",
+          "rating": 4.8,
+          "reviews": 46,
+          "address": "Durlacher Str. 5, 76275 Ettlingen",
+          "website": "https://www.google.com/goto?url=CAESVgHEIkXXtIeC__jiGevVyzKOFMId0ElY_dGr4zl8bzQ3VvDRifJCDA9gGhTvtF7zvFBBwwrlKU2r0WinX7k8QW532VQceiPcRTmYu3HmPjGg0Aj8XDBw",
+          "appearsFor": [
+            "Entrümpelung Ettlingen"
+          ],
+          "reviewsPrev": 46,
+          "ratingPrev": 4.8
+        },
+        {
+          "name": "Zack Dienstleistungen - Haushaltsauflösung Ettlingen Karlsruhe",
+          "rating": 5,
+          "reviews": 3,
+          "address": "Rheinstraße 19, 76275 Ettlingen",
+          "website": "https://www.google.com/goto?url=CAESXAHEIkXXF3l-_k0f6UFWN-nipOnK8tK60YBaO6RzggMvM9ZDNHq31ze62wMGAzmGHFRzOzkKzswuTQpcKPUzM1KY7Y1aSM9S3Tqgu-DtWnkFQMS4c8ELRGht8vR3",
+          "appearsFor": [
+            "Entrümpelung Ettlingen"
+          ],
+          "reviewsPrev": 3,
+          "ratingPrev": 5
+        },
+        {
+          "name": "MBA Entrümpelung",
+          "rating": 5,
+          "reviews": 8,
+          "address": "Herrenstraße 39, 76437 Rastatt",
+          "website": "https://www.google.com/goto?url=CAESZAHEIkXXxDXaR5oKZNImY0lCamKqQ9SvBmibqsVeLSGhOb7mvTxmR9UvKDEhEQkUxwFsg7EfUCNnTwSNSAp5XLhFJX9UB1teRXTDytl5Jsyyg6YLles2H7S4G3CzcrLMn5UJcZo",
+          "appearsFor": [
+            "Kellerentrümpelung Rastatt"
+          ],
+          "reviewsPrev": 8,
+          "ratingPrev": 5
+        },
+        {
+          "name": "RA³ Gewerbeverein für Einwohner, Industrie und Handel in Rastatt e. V.",
+          "rating": 5,
+          "reviews": 1,
+          "address": "Westring 21/2, 76437 Rastatt",
+          "website": "http://rastatt-hoch-drei.de/",
+          "appearsFor": [
+            "Gewerberäumung Rastatt"
+          ],
+          "reviewsPrev": 1,
+          "ratingPrev": 5
+        },
+        {
+          "name": "Sirius Business Park Rastatt",
+          "rating": 4.7,
+          "reviews": 62,
+          "address": "Karlsruher Str. 31-33, 76437 Rastatt",
+          "website": "https://www.google.com/goto?url=CAESdAHEIkXXgkJnM4OPqTakH09ZjtIz32NBtGb35jh14irD0cV1sZnMUadRQvIwi5AeFHLihrf7UkeDU7a-UsFWTwLCQI4GUDr7ibfahDZ0Raoj-iA-ArEZW8q3pvwP-rDazUFmFkRKuboTuSGIMo8URncxljuP",
+          "appearsFor": [
+            "Gewerberäumung Rastatt"
+          ],
+          "reviewsPrev": null,
+          "ratingPrev": null
         }
       ]
     }
