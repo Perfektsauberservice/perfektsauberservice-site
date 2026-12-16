@@ -12,8 +12,16 @@
     {
       "q": "entrümpelung au am rhein",
       "page": "https://perfektsauberservice.com/",
-      "position": 98.67,
-      "impressions": 3,
+      "position": 98,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "q": "entrümpelung bühl",
+      "page": "https://perfektsauberservice.com/entruempelung-buehl",
+      "position": 87,
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0
     },
@@ -36,8 +44,8 @@
     {
       "q": "entrümpelung gernsbach",
       "page": "https://perfektsauberservice.com/",
-      "position": 54.71,
-      "impressions": 7,
+      "position": 55.5,
+      "impressions": 8,
       "clicks": 0,
       "ctr": 0
     },
@@ -68,8 +76,8 @@
     {
       "q": "gebäudereinigung gaggenau",
       "page": "https://perfektsauberservice.com/",
-      "position": 80.14,
-      "impressions": 7,
+      "position": 80.13,
+      "impressions": 8,
       "clicks": 0,
       "ctr": 0
     },
@@ -156,8 +164,8 @@
     {
       "q": "treppenhausreinigung rastatt",
       "page": "https://perfektsauberservice.com/",
-      "position": 65.1,
-      "impressions": 10,
+      "position": 65,
+      "impressions": 13,
       "clicks": 0,
       "ctr": 0
     },
